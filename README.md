@@ -1,3 +1,11 @@
+![Profile Views](https://komarev.com/ghpvc/?username=Liidanny&color=blue)
+![GitHub followers](https://img.shields.io/github/followers/Liidanny?style=social)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/danny-olami)
+[![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:darlovey001@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green)](https://kdtdv5u5savha.ok.kimi.link)
+
+
+
 # 👋 Hi, I'm Danny Olami
 
 **AI Evaluation Specialist | Prompt Engineer | LLM Researcher**
